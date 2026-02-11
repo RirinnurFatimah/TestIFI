@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Custom Base */
+@layer base {
+  html {
+    font-family: "Roboto", sans-serif;
+  }
+}
+
+/* Custom Utilities */
+@layer utilities {
+
+  /* Scroll logo animation */
+  @keyframes scroll-left {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll-left 30s linear infinite;
+  }
+
+  /* CTA Background Move */
+  @keyframes move-light {
+    0% {
+      transform: translateX(-30%);
+    }
+    100% {
+      transform: translateX(30%);
+    }
+  }
+
+  .animate-move-light {
+    animation: move-light 6s ease-in-out infinite alternate;
+  }
+}
